@@ -1,0 +1,42 @@
+{
+  "test_url": "https://github.com",
+  "concurrency": 100,
+  "timeout_seconds": 20,
+  "sources": [
+    {
+      "name": "HTTP",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/Skillter/ProxyGather/refs/heads/master/proxies/working-proxies-http.txt"
+    },
+    {
+      "name": "HTTP",
+      "type": "http",
+      "url": "https://raw.githubusercontent.com/TheSpeedX/SOCKS-List/master/http.txt"
+    },
+    {
+      "name": "SOCKS4",
+      "type": "socks4",
+      "url": "https://raw.githubusercontent.com/Skillter/ProxyGather/refs/heads/master/proxies/working-proxies-socks4.txt"
+    },
+    {
+        "name":"SOCKS4",
+        "type":"socks4",
+        "url":"https://raw.githubusercontent.com/TheSpeedX/SOCKS-List/master/socks4.txt"
+    },
+    {
+        "name":"SOCKS5",
+        "type":"socks5",
+        "url":"https://raw.githubusercontent.com/TheSpeedX/SOCKS-List/master/socks5.txt"
+    },
+    {
+      "name": "SOCKS5",
+      "type": "socks5",
+      "url": "https://raw.githubusercontent.com/Skillter/ProxyGather/refs/heads/master/proxies/working-proxies-socks5.txt"
+    },
+    {
+      "name": "Mixed",
+      "type": "mixed",
+      "url": "https://raw.githubusercontent.com/proxifly/free-proxy-list/refs/heads/main/proxies/all/data.txt"
+    }
+  ]
+}
